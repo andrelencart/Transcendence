@@ -1,3 +1,7 @@
+> [!NOTE]
+> This is my personal version of **ft_transcendence**, my final team project at 42 Lisboa.
+> The original, built with João Muñoz, Victor and Pedro Louzada, is at [jomunoz42/ft_transcendence](https://github.com/jomunoz42/ft_transcendence).
+
 *This project has been created as part of the 42 curriculum by jomunoz, vibarre, andcarva, pbongiov.*
 
 # MyPlaylist
